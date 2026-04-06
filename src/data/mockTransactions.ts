@@ -1,0 +1,90 @@
+import type { Transaction } from '../types';
+
+/** Seeded mock data for demo - realistic Indian personal finance sample. */
+export const initialTransactions: Transaction[] = [
+  {
+    id: '1',
+    date: '2026-04-01',
+    amount: 85000,
+    category: 'Salary',
+    type: 'income',
+    description: 'Monthly salary credit',
+  },
+  {
+    id: '2',
+    date: '2026-04-02',
+    amount: 25000,
+    category: 'Utilities',
+    type: 'expense',
+    description: 'House rent transfer',
+  },
+  {
+    id: '3',
+    date: '2026-04-03',
+    amount: 1850,
+    category: 'Groceries',
+    type: 'expense',
+    description: 'BigBasket weekly groceries',
+  },
+  {
+    id: '4',
+    date: '2026-04-05',
+    amount: 2200,
+    category: 'Utilities',
+    type: 'expense',
+    description: 'Electricity bill payment',
+  },
+  {
+    id: '5',
+    date: '2026-04-07',
+    amount: 3000,
+    category: 'Health',
+    type: 'expense',
+    description: 'Health insurance premium',
+  },
+  {
+    id: '6',
+    date: '2026-04-09',
+    amount: 4200,
+    category: 'Freelance',
+    type: 'income',
+    description: 'Freelance website advance',
+  },
+  {
+    id: '7',
+    date: '2026-04-10',
+    amount: 3200,
+    category: 'Transport',
+    type: 'expense',
+    description: 'Fuel plus metro recharge',
+  },
+  {
+    id: '8',
+    date: '2026-04-12',
+    amount: 799,
+    category: 'Subscriptions',
+    type: 'expense',
+    description: 'OTT annual plan split monthly',
+  },
+  {
+    id: '9',
+    date: '2026-04-14',
+    amount: 6000,
+    category: 'Other',
+    type: 'expense',
+    description: 'SIP investment',
+  },
+];
+
+export const CATEGORIES = [
+  'Salary',
+  'Freelance',
+  'Groceries',
+  'Dining',
+  'Transport',
+  'Utilities',
+  'Shopping',
+  'Health',
+  'Subscriptions',
+  'Other',
+] as const;
